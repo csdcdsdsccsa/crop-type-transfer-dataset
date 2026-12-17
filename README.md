@@ -4,7 +4,7 @@
 
 ## 下载与覆盖范围
 
-在 [v1.0.0 Release](../../releases/tag/v1.0.0) 下载两个压缩包。
+在 [v1.0.0 Release](https://github.com/csdcdsdsccsa/crop-type-transfer-dataset/releases/tag/v1.0.0) 下载两个压缩包。
 
 | 文件 | 内容 | 覆盖范围 |
 |---|---|---|
