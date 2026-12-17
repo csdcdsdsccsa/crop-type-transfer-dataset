@@ -4,11 +4,11 @@
 
 ## 下载与覆盖范围
 
-在 [v1.0.0 Release](https://github.com/csdcdsdsccsa/crop-type-transfer-dataset/releases/tag/v1.0.0) 下载两个压缩包。
+从 [百度网盘](https://pan.baidu.com/s/1OPjW3Enwym544RrljF98VQ?pwd=8p5w) 下载两个压缩包，提取码为 `8p5w`。
 
 | 文件 | 内容 | 覆盖范围 |
 |---|---|---|
-| `crop-spectral-samples.zip` | 21 个 CSV，15 个训练表和 6 个验证表 | 训练为堪萨斯州、明尼苏达州和南达科他州 2019–2023 年。验证为法国、德国、意大利、波兰、罗马尼亚和西班牙 2018 年 |
+| `不同区域-作物（小麦和玉米）-一维时间序列光谱数据.zip` | 21 个 CSV，15 个训练表和 6 个验证表 | 训练为堪萨斯州、明尼苏达州和南达科他州 2019–2023 年。验证为法国、德国、意大利、波兰、罗马尼亚和西班牙 2018 年 |
 | `data.zip` | 129 个 105 波段 GeoTIFF | 训练图块为明尼苏达州和南达科他州 2019–2023 年。测试图块为法国、德国和西班牙 2018 年。南达科他州 2020 年有 9 块，其余所列地区年份各 10 块 |
 
 美国训练样点的作物标签来自 USDA Cropland Data Layer（CDL），欧洲验证样点来自 LUCAS 地面调查。图块按 `training_*` 和 `testing_*` 目录组织。
